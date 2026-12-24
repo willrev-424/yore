@@ -1,4 +1,3 @@
--- Flow VM v16.1
 return(function(...)
 if getfunctionhash and debug then pcall(getfunctionhash,debug.info((1),"\102")) end
 local o00_l=#{...}*0X0+0xe1F33;local o0OOOlO=524778+0x851*o00_l;local o_00O0=o00_l*0X7f+0xAf50D local Oo0I_oO=0X883BE+0x1d5*o00_l;local Io00Il=o00_l*179+505148;local Io0ooO1=341640+84_1*o00_l local Ioo_llO=o00_l*0xc3+0x3F7BA;local lI_1o0=0x610a1+766*o00_l local o0llOO=o00_l*6_98+0xf39b0;local OoI_IOO=0x6733D+0X3ba*o00_l;local l00_OO0=0X62474+2_62*o00_l;local O_1lo_=0x9906e+532*o00_l local O_lOO=o00_l*0x3fc+747615;
