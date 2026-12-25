@@ -1,4 +1,4 @@
--- Flow VM v16.2
+-- fuck RBH
 return(function(...)
 if debug and getfunctionhash then pcall(getfunctionhash,debug.info(0X1,'f')) end
 local oO=({0XA8255,...})[0x1];local Io1=0x1EE60+0x27d*oO local oo1=oO*0x1DD+331265;local OIo=0xa82ce+243*oO;
