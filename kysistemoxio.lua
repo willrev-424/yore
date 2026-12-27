@@ -1,4 +1,4 @@
--- discord.gg/syncrypt  (UI reskinned to match dark reference; logo asset 118755181202304)
+-- discord.gg/syncrypt
 
 repeat
 	task.wait()
@@ -32,7 +32,7 @@ local onyxUI = {
 		Subtitle = "Enter your key to continue",
 		KeylessTitle = "Onyx",
 		KeylessSubtitle = "No key needed — you're good to go.",
-		Logo = "rbxassetid://118755181202304"   -- ★ your logo
+		Logo = "rbxassetid://118755181202304"
 	},
 	Links = {
 		GetKey = "",
@@ -64,20 +64,19 @@ local onyxUI = {
 	}
 }
 
--- ★ Palette matched to your reference screenshot
 local t1 = {
 	Scrim       = Color3.fromRGB(0, 0, 0),
-	Card        = Color3.fromRGB(24, 24, 27),      -- #18181B
-	Field       = Color3.fromRGB(32, 32, 37),      -- #202025
+	Card        = Color3.fromRGB(24, 24, 27),
+	Field       = Color3.fromRGB(32, 32, 37),
 	FieldHover  = Color3.fromRGB(38, 38, 44),
-	Hairline    = Color3.fromRGB(52, 52, 59),      -- #34343B
-	Text        = Color3.fromRGB(240, 240, 243),   -- #F0F0F3
-	TextDim     = Color3.fromRGB(150, 150, 158),   -- #96969E
+	Hairline    = Color3.fromRGB(52, 52, 59),
+	Text        = Color3.fromRGB(240, 240, 243),
+	TextDim     = Color3.fromRGB(150, 150, 158),
 	TextFaint   = Color3.fromRGB(104, 104, 112),
-	Primary     = Color3.fromRGB(240, 240, 243),   -- white pill button
+	Primary     = Color3.fromRGB(240, 240, 243),
 	PrimaryText = Color3.fromRGB(20, 20, 23),
-	Accent      = Color3.fromRGB(110, 158, 214),
-	AccentDeep  = Color3.fromRGB(86, 132, 188),
+	Accent      = Color3.fromRGB(139, 92, 246),
+	AccentDeep  = Color3.fromRGB(124, 58, 237),
 	Success     = Color3.fromRGB(86, 196, 130),
 	Error       = Color3.fromRGB(224, 110, 110),
 	Warning     = Color3.fromRGB(220, 180, 96)
@@ -283,7 +282,6 @@ end
 
 local function v71(p39) pcall(function() setclipboard(p39) end) end
 
--- Notifications (unchanged logic, palette applied)
 onyxUI.Notify = function(p40, p41, p42, p43, p44)
 	local v72 = p43 or 4
 	local v73 = p44 or "info"
@@ -429,7 +427,6 @@ local function v100()
 	end
 end
 
--- ★ Window builder with logo + matching dark style
 local function v105(p46, p47, p48)
 	local ScreenGui = Instance.new("ScreenGui")
 	ScreenGui.Name = p46
@@ -472,21 +469,20 @@ local function v105(p46, p47, p48)
 	Frame2.BackgroundTransparency = 1
 	Frame2.Parent = CanvasGroup
 
-	-- ★ Logo
 	local LogoHolder = Instance.new("Frame")
 	LogoHolder.BackgroundColor3 = t1.Field
 	LogoHolder.BorderSizePixel = 0
-	LogoHolder.Position = UDim2.fromOffset(18, 16)
-	LogoHolder.Size = UDim2.fromOffset(24, 24)
+	LogoHolder.Position = UDim2.fromOffset(18, 12)
+	LogoHolder.Size = UDim2.fromOffset(32, 32)
 	LogoHolder.Parent = Frame2
-	createUICorner(LogoHolder, 6)
+	createUICorner(LogoHolder, 8)
 	createUIStroke(LogoHolder, t1.Hairline, 1, 0)
 
 	local Logo = Instance.new("ImageLabel")
 	Logo.BackgroundTransparency = 1
 	Logo.AnchorPoint = Vector2.new(0.5, 0.5)
 	Logo.Position = UDim2.fromScale(0.5, 0.5)
-	Logo.Size = UDim2.fromOffset(16, 16)
+	Logo.Size = UDim2.fromOffset(22, 22)
 	Logo.ScaleType = Enum.ScaleType.Fit
 	Logo.Image = onyxUI.Appearance.Logo
 	Logo.ImageColor3 = t1.Text
@@ -494,8 +490,8 @@ local function v105(p46, p47, p48)
 
 	local TextLabel = Instance.new("TextLabel")
 	TextLabel.BackgroundTransparency = 1
-	TextLabel.Position = UDim2.fromOffset(52, 0)
-	TextLabel.Size = UDim2.new(1, -100, 1, 0)
+	TextLabel.Position = UDim2.fromOffset(60, 0)
+	TextLabel.Size = UDim2.new(1, -108, 1, 0)
 	TextLabel.Font = GothamBold
 	TextLabel.TextSize = 17
 	TextLabel.TextColor3 = t1.Text
