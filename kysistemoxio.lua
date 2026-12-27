@@ -629,12 +629,10 @@ local function v127(p56, p57, p58)
 	Frame2.Parent = p56
 	createUIPadding(Frame2, 16, 16, 0, 0)
 
-	local n3 = 0
-
 	local TextLabel = Instance.new("TextLabel")
 	TextLabel.BackgroundTransparency = 1
-	TextLabel.Position = UDim2.fromOffset(n3, 10)
-	TextLabel.Size = UDim2.new(1, -(n3 + 64 + 12), 0, 16)
+	TextLabel.Position = UDim2.fromOffset(0, 10)
+	TextLabel.Size = UDim2.new(1, -(64 + 12), 0, 16)
 	TextLabel.Font = GothamBold
 	TextLabel.TextSize = 13
 	TextLabel.TextColor3 = t1.Text
@@ -645,8 +643,8 @@ local function v127(p56, p57, p58)
 
 	local TextLabel2 = Instance.new("TextLabel")
 	TextLabel2.BackgroundTransparency = 1
-	TextLabel2.Position = UDim2.fromOffset(n3, 29)
-	TextLabel2.Size = UDim2.new(1, -(n3 + 64 + 12), 0, 14)
+	TextLabel2.Position = UDim2.fromOffset(0, 29)
+	TextLabel2.Size = UDim2.new(1, -(64 + 12), 0, 14)
 	TextLabel2.Font = GothamMedium
 	TextLabel2.TextSize = 11.5
 	TextLabel2.TextColor3 = t1.TextDim
