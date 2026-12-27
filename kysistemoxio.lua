@@ -630,25 +630,6 @@ local function v127(p56, p57, p58)
 	createUIPadding(Frame2, 16, 16, 0, 0)
 
 	local n3 = 0
-	if onyxUI.Shop.Icon and onyxUI.Shop.Icon ~= "" then
-		local Frame3 = Instance.new("Frame")
-		Frame3.AnchorPoint = Vector2.new(0, 0.5)
-		Frame3.Position = UDim2.new(0, 0, 0.5, 0)
-		Frame3.Size = UDim2.fromOffset(34, 34)
-		Frame3.BackgroundColor3 = t1.Field
-		Frame3.BorderSizePixel = 0
-		Frame3.Parent = Frame2
-		createUICorner(Frame3, 8)
-		local ImageLabel = Instance.new("ImageLabel")
-		ImageLabel.AnchorPoint = Vector2.new(0.5, 0.5)
-		ImageLabel.Position = UDim2.fromScale(0.5, 0.5)
-		ImageLabel.Size = UDim2.fromOffset(22, 22)
-		ImageLabel.BackgroundTransparency = 1
-		ImageLabel.ScaleType = Enum.ScaleType.Fit
-		ImageLabel.Image = onyxUI.Shop.Icon
-		ImageLabel.Parent = Frame3
-		n3 = 46
-	end
 
 	local TextLabel = Instance.new("TextLabel")
 	TextLabel.BackgroundTransparency = 1
